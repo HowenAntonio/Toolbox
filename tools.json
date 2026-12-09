@@ -3,6 +3,48 @@
     "name": "JSON Viewer",
     "description": "Tempel atau upload JSON, lihat sebagai tree, sembunyikan field, lalu copy hasilnya.",
     "url": "https://howenantonio.github.io/JSON-Viewer/",
-    "tags": ["json", "viewer", "data"]
+    "tags": ["json", "data", "viewer"]
+  },
+  {
+    "name": "Decoder",
+    "description": "Decode dan encode JWT, Base64, dan URL.",
+    "url": "https://howenantonio.github.io/Decoder/",
+    "tags": ["encode", "api", "security"]
+  },
+  {
+    "name": "Text Diff",
+    "description": "Bandingkan dua teks atau kode, per baris dan per kata.",
+    "url": "https://howenantonio.github.io/Text-Diff/",
+    "tags": ["text", "diff"]
+  },
+  {
+    "name": "Generator",
+    "description": "Generate UUID (v4/v7), hash MD5/SHA, dan password acak.",
+    "url": "https://howenantonio.github.io/Generator/",
+    "tags": ["security", "encode"]
+  },
+  {
+    "name": "Cron Explainer",
+    "description": "Terjemahkan cron expression ke bahasa biasa dan lihat jadwal berikutnya.",
+    "url": "https://howenantonio.github.io/Cron-Explainer/",
+    "tags": ["devops", "time"]
+  },
+  {
+    "name": "Markdown Previewer",
+    "description": "Tulis markdown dan lihat hasilnya langsung.",
+    "url": "https://howenantonio.github.io/Markdown-Previewer/",
+    "tags": ["text", "markdown"]
+  },
+  {
+    "name": "Image Tools",
+    "description": "Kompres, resize, dan ubah format gambar (JPEG, PNG, WebP).",
+    "url": "https://howenantonio.github.io/Image-Tools/",
+    "tags": ["image", "media"]
+  },
+  {
+    "name": "Color Tools",
+    "description": "Konversi warna, cek kontras WCAG, dan buat palet.",
+    "url": "https://howenantonio.github.io/Color-Tools/",
+    "tags": ["design", "color"]
   }
 ]
