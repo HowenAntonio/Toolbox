@@ -46,5 +46,11 @@
     "description": "Konversi warna, cek kontras WCAG, dan buat palet.",
     "url": "https://howenantonio.github.io/Color-Tools/",
     "tags": ["design", "color"]
+  },
+  {
+    "name": "Percent Calculator",
+    "description": "Hitung naik/turun persen, persentase dari suatu nilai, diskon, dan nilai awal.",
+    "url": "https://howenantonio.github.io/Percent-Calculator/",
+    "tags": ["math", "percent"]
   }
 ]
